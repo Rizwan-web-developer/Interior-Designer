@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Interiors — Luxury Interior Design Studio",
+  "description": "Timeless architectural interiors, curated residential sanctuaries, and bespoke commercial spaces crafted by Atelier Interiors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
